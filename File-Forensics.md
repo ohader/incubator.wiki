@@ -1,9 +1,9 @@
-## References
+## References & Resources
 
-* https://github.com/ohader/incubator/wiki/Resources/small-disk.img.gz as used further down on this page (`gunzip small-disk.img.gz` downloaded file)
 * http://sleuthkit.org/
   + basics: http://wiki.sleuthkit.org/index.php?title=FS_Analysis
   + cases: http://wiki.sleuthkit.org/index.php?title=Case_Studies
+* https://github.com/ohader/incubator/wiki/Resources/small-disk.img.gz as used further down on this page (`gunzip small-disk.img.gz` downloaded file)
 
 ## Action dates for this "case"
 
